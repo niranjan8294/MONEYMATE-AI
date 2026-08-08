@@ -1,0 +1,30 @@
+PROPRIETARY SOFTWARE LICENSE AGREEMENT
+
+Copyright (c) 2026 Niranjan Bhagat. All rights reserved.
+
+Project Name: Financial Advisor
+Contact: niranjanbhagt5773@gmail.com
+
+1. OWNERSHIP & INTELLECTUAL PROPERTY
+This software project, including all original source code, architecture, documentation, UI/UX, and other original intellectual property created by Niranjan Bhagat (the "Software"), is the exclusive intellectual property of Niranjan Bhagat. The Software is protected by applicable copyright laws and international intellectual property treaties.
+
+2. PERMITTED USE
+You are granted a limited, non-exclusive, non-transferable license to:
+(a) View and inspect the source code.
+(b) Run the software locally for non-commercial, personal, or evaluation purposes.
+
+3. PROHIBITED USE
+Without explicit, prior written permission from Niranjan Bhagat, you are strictly prohibited from:
+(a) Using the Software, in whole or in part, for any commercial purpose.
+(b) Redistributing, sublicensing, or selling the Software.
+(c) Modifying, adapting, or creating derivative works of the original code.
+(d) Claiming ownership or authorship of the Software.
+
+4. THIRD-PARTY COMPONENTS
+This project utilizes third-party open-source software, APIs, and libraries. These external dependencies are not covered by this proprietary license and remain strictly governed by their respective licenses (e.g., MIT, Apache 2.0). Nothing in this license shall be construed to restrict your rights under those third-party open-source licenses, nor does this license claim ownership over third-party intellectual property.
+
+5. EXTERNAL APIS & MODELS
+The Software interfaces with external APIs and AI/ML models (such as OpenAI and NVIDIA). The rights to those external services, models, and datasets are held by their respective owners and are subject to their own Terms of Service.
+
+6. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
